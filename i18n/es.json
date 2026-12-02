@@ -43,6 +43,15 @@
             "description": "Ubica la estación más cercana, escanea el código QR de la bicicleta e inicia tu viaje en segundos. Cuando termines, estaciónala en cualquier estación BiciGO y finaliza tu recorrido desde la app."
         }
     },
+    "videos": {
+        "title": "Videos",
+        "product": {
+            "title": "Sobre el producto"
+        },
+        "team": {
+            "title": "Sobre el equipo"
+        }
+    },
     "rights": {
         "content": "© 2026 BICIGO. Todos los derechos reservados."
     },

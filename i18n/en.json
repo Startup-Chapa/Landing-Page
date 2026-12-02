@@ -42,6 +42,15 @@
             "title": "Students and citizens",
             "description": "Find the nearest station, scan the QR code on the bike, and start your ride in seconds. When you're done, park it at any BiciGO station and end your trip from the app."
         }
+    },  
+    "videos": {
+        "title": "Videos",
+        "product": {
+            "title": "About the product"
+        },
+        "team": {
+            "title": "About the team"
+        }
     },
     "rights": {
         "content": "© 2026 BICIGO. All rights reserved."
